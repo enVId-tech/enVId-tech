@@ -63,22 +63,22 @@
   
   <span align="center">
     <a href="https://github.com/enVId-tech/Portfolio-Website" target="_blank">
-      <img src="https://readme-lang-tuyxopyht-envidtechs-projects.vercel.app/api/pin/?username=enVId-tech&repo=Portfolio-Website&theme=dark" width="45%" alt="My Portfolio Website - On hold"/>
+      <img src="https://readme-lang-a4i1owqgi-envidtechs-projects.vercel.app/api/pin/?username=enVId-tech&repo=Portfolio-Website&theme=dark" width="45%" alt="My Portfolio Website - On hold"/>
     </a>
     <a href="https://github.com/enVId-tech/WebDav-UI" target="_blank">
-      <img src="https://readme-lang-tuyxopyht-envidtechs-projects.vercel.app/api/pin/?username=enVId-tech&repo=WebDav-UI&theme=dark" width="45%" alt="WebDav-UI"/>
+      <img src="https://readme-lang-a4i1owqgi-envidtechs-projects.vercel.app/api/pin/?username=enVId-tech&repo=WebDav-UI&theme=dark" width="45%" alt="WebDav-UI"/>
     </a>
     <a href="https://github.com/enVId-tech/Domain-Resources-Web" target="_blank">
-      <img src="https://readme-lang-tuyxopyht-envidtechs-projects.vercel.app/api/pin/?username=enVId-tech&repo=Domain-Resources-Web&theme=dark" width="45%" alt="Domain Resources Web"/>
+      <img src="https://readme-lang-a4i1owqgi-envidtechs-projects.vercel.app/api/pin/?username=enVId-tech&repo=Domain-Resources-Web&theme=dark" width="45%" alt="Domain Resources Web"/>
     </a>
     <a href="https://github.com/enVId-tech/NPM-VersionLib" target="_blank">
-      <img src="https://readme-lang-tuyxopyht-envidtechs-projects.vercel.app/api/pin/?username=enVId-tech&repo=NPM-VersionLib&theme=dark" width="45%" alt="NPM Version Library"/>
+      <img src="https://readme-lang-a4i1owqgi-envidtechs-projects.vercel.app/api/pin/?username=enVId-tech&repo=NPM-VersionLib&theme=dark" width="45%" alt="NPM Version Library"/>
     </a>
     <a href="https://github.com/enVId-tech/New-Robotics-Website-Redesign" target="_blank">
-      <img src="https://readme-lang-tuyxopyht-envidtechs-projects.vercel.app/api/pin/?username=enVId-tech&repo=New-Robotics-Website-Redesign&theme=dark" width="45%" alt="New Robotics Website Redesign"/>
+      <img src="https://readme-lang-a4i1owqgi-envidtechs-projects.vercel.app/api/pin/?username=enVId-tech&repo=New-Robotics-Website-Redesign&theme=dark" width="45%" alt="New Robotics Website Redesign"/>
     </a>
     <a href="https://github.com/enVId-tech/MC-TowerDef-Kt" target="_blank">
-      <img src="https://readme-lang-tuyxopyht-envidtechs-projects.vercel.app/api/pin/?username=enVId-tech&repo=MC-TowerDef-Kt&theme=dark" width="45%" alt="MC Tower Def Kt"/>
+      <img src="https://readme-lang-a4i1owqgi-envidtechs-projects.vercel.app/api/pin/?username=enVId-tech&repo=MC-TowerDef-Kt&theme=dark" width="45%" alt="MC Tower Def Kt"/>
     </a>
   </span>
 </div>
@@ -88,22 +88,22 @@
     <strong>Contributing Projects</strong>
   </h2>
   <a href="https://github.com/FRC4079/Crescendo-2024" target="_blank">
-    <img src="https://readme-lang-tuyxopyht-envidtechs-projects.vercel.app/api/pin/?username=FRC4079&repo=Crescendo-2024&theme=dark" width="45%" alt="Crescendo 2024"/>
+    <img src="https://readme-lang-a4i1owqgi-envidtechs-projects.vercel.app/api/pin/?username=FRC4079&repo=Crescendo-2024&theme=dark" width="45%" alt="Crescendo 2024"/>
   </a>
   <a href="https://github.com/FRC4079/SwerveBaseTemplate" target="_blank">
-    <img src="https://readme-lang-tuyxopyht-envidtechs-projects.vercel.app/api/pin/?username=FRC4079&repo=SwerveBaseTemplate&theme=dark" width="45%" alt="Swerve Base Template"/>
+    <img src="https://readme-lang-a4i1owqgi-envidtechs-projects.vercel.app/api/pin/?username=FRC4079&repo=SwerveBaseTemplate&theme=dark" width="45%" alt="Swerve Base Template"/>
   </a>
   <a href="https://github.com/FRC4079/Reefscape-2025" target="_blank">
-    <img src="https://readme-lang-tuyxopyht-envidtechs-projects.vercel.app/api/pin/?username=FRC4079&repo=Reefscape-2025&theme=dark" width="45%" alt="Reefscape 2025"/>
+    <img src="https://readme-lang-a4i1owqgi-envidtechs-projects.vercel.app/api/pin/?username=FRC4079&repo=Reefscape-2025&theme=dark" width="45%" alt="Reefscape 2025"/>
   </a>
   <a href="https://github.com/FRC4079/Reefscape-2025-Offseason" target="_blank">
-    <img src="https://readme-lang-tuyxopyht-envidtechs-projects.vercel.app/api/pin/?username=FRC4079&repo=Reefscape-2025-Offseason&theme=dark" width="45%" alt="Reefscape 2025 Offseason"/>
+    <img src="https://readme-lang-a4i1owqgi-envidtechs-projects.vercel.app/api/pin/?username=FRC4079&repo=Reefscape-2025-Offseason&theme=dark" width="45%" alt="Reefscape 2025 Offseason"/>
   </a>
   <a href="https://github.com/FRC4079/FRC-Swerve-Template-2023" target="_blank">
-    <img src="https://readme-lang-tuyxopyht-envidtechs-projects.vercel.app/api/pin/?username=FRC4079&repo=FRC-Swerve-Template-2023&theme=dark" width="45%" alt="FRC Swerve Template 2023"/>
+    <img src="https://readme-lang-a4i1owqgi-envidtechs-projects.vercel.app/api/pin/?username=FRC4079&repo=FRC-Swerve-Template-2023&theme=dark" width="45%" alt="FRC Swerve Template 2023"/>
   </a>
   <a href="https://github.com/Tonkotsu-Tech-Robotics/Swerve-2025" target="_blank">
-    <img src="https://readme-lang-tuyxopyht-envidtechs-projects.vercel.app/api/pin/?username=Tonkotsu-Tech-Robotics&repo=Swerve-2025&theme=dark" width="45%" alt="Swerve 2025">
+    <img src="https://readme-lang-a4i1owqgi-envidtechs-projects.vercel.app/api/pin/?username=Tonkotsu-Tech-Robotics&repo=Swerve-2025&theme=dark" width="45%" alt="Swerve 2025">
   </a>
 </div>
 
@@ -112,10 +112,10 @@
     <strong>Current Focus Projects</strong>
   </h2>
     <a href="https://github.com/enVId-tech/FAST-File-Explorer" target="_blank">
-      <img src="https://readme-lang-tuyxopyht-envidtechs-projects.vercel.app/api/pin/?username=enVId-tech&repo=FAST-File-Explorer&theme=dark" width="45%" alt="FAST File Explorer"/>
+      <img src="https://readme-lang-a4i1owqgi-envidtechs-projects.vercel.app/api/pin/?username=enVId-tech&repo=FAST-File-Explorer&theme=dark" width="45%" alt="FAST File Explorer"/>
     </a>
     <a href="https://github.com/enVId-tech/MC-Server-Manager-UI" target="_blank">
-      <img src="https://readme-lang-tuyxopyht-envidtechs-projects.vercel.app/api/pin/?username=enVId-tech&repo=MC-Server-Manager-UI&theme=dark" width="45%" alt="MC Server Manager UI"/>
+      <img src="https://readme-lang-a4i1owqgi-envidtechs-projects.vercel.app/api/pin/?username=enVId-tech&repo=MC-Server-Manager-UI&theme=dark" width="45%" alt="MC Server Manager UI"/>
     </a>
 </div>
 
@@ -124,8 +124,8 @@
   <h3 align="center">Statistics</h3>
   
   <br>
-  <img src="https://readme-lang-tuyxopyht-envidtechs-projects.vercel.app/api/wakatime?username=1570&api_domain=hackatime.hackclub.com&&custom_title=Hackatime+Stats&theme=radical&langs_count=10" align="left" width="54%" />
-  <img align="center" src="https://readme-lang-tuyxopyht-envidtechs-projects.vercel.app/api/top-langs/?username=enVId-tech&langs_count=5&exclude_repo=ReadmeLang&theme=radical" width="39%" />
+  <img src="https://readme-lang-a4i1owqgi-envidtechs-projects.vercel.app/api/wakatime?username=1570&api_domain=hackatime.hackclub.com&&custom_title=Hackatime+Stats&theme=radical&langs_count=10" align="left" width="54%" />
+  <img align="center" src="https://readme-lang-a4i1owqgi-envidtechs-projects.vercel.app/api/top-langs/?username=enVId-tech&langs_count=5&exclude_repo=ReadmeLang&theme=radical" width="39%" />
 
   <br><br>
   <img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=enVId-tech&theme=2077" width="30%">
