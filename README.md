@@ -102,21 +102,15 @@
   <a href="https://github.com/FRC4079/FRC-Swerve-Template-2023" target="_blank">
     <img src="https://readme-lang-a4i1owqgi-envidtechs-projects.vercel.app/api/pin/?username=FRC4079&repo=FRC-Swerve-Template-2023&theme=dark" width="45%" alt="FRC Swerve Template 2023"/>
   </a>
-  <a href="https://github.com/Tonkotsu-Tech-Robotics/Swerve-2025" target="_blank">
-    <img src="https://readme-lang-a4i1owqgi-envidtechs-projects.vercel.app/api/pin/?username=Tonkotsu-Tech-Robotics&repo=Swerve-2025&theme=dark" width="45%" alt="Swerve 2025">
-  </a>
 </div>
 
 <div align="center">
   <h2 align="center">
     <strong>Current Focus Projects</strong>
   </h2>
-    <a href="https://github.com/enVIdCodeSandbox/FAST-File-Explorer" target="_blank">
-      <img src="https://readme-lang-a4i1owqgi-envidtechs-projects.vercel.app/api/pin/?username=enVIdCodeSandbox&repo=FAST-File-Explorer&theme=dark" width="45%" alt="FAST File Explorer"/>
-    </a>
-    <a href="https://github.com/enVId-tech/MC-Server-Manager-UI" target="_blank">
-      <img src="https://readme-lang-a4i1owqgi-envidtechs-projects.vercel.app/api/pin/?username=enVId-tech&repo=MC-Server-Manager-UI&theme=dark" width="45%" alt="MC Server Manager UI"/>
-    </a>
+  <a href="https://github.com/Tonkotsu-Tech-Robotics/Swerve-2025" target="_blank">
+    <img src="https://readme-lang-a4i1owqgi-envidtechs-projects.vercel.app/api/pin/?username=Tonkotsu-Tech-Robotics&repo=Swerve-2025&theme=dark" width="45%" alt="Swerve 2025">
+  </a>
 </div>
 
 <div align="center">
